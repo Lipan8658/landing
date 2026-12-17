@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade - Códigos de Bio FF Brasil (Bio FF)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      background-color: #fafafa;
+    }
+    .container {
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-top: 0;
+      color: #111;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 28px;
+      color: #111;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 0.98rem;
+      color: #444;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: #0b57d0;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 24px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+      font-size: 0.85rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Política de Privacidade</h1>
+    <p class="meta">
+      <strong>Aplicativo:</strong> Códigos de Bio FF Brasil (Bio FF)<br>
+      <strong>Desenvolvedor:</strong> Arise Apps<br>
+      <strong>Última atualização:</strong> 17 de dezembro de 2026
+    </p>
+
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>Códigos de Bio FF Brasil (Bio FF)</strong>, desenvolvido por <strong>Arise Apps</strong>, lida com as informações dos usuários. Ao utilizar o aplicativo, você concorda com os termos descritos abaixo.
+    </p>
+
+    <h2>1. Coleta e Uso de Dados</h2>
+    <p>
+      O <strong>Bio FF</strong> foi projetado para funcionar sem exigir criação de conta, login ou cadastro. Nós não coletamos diretamente informações pessoais identificáveis, como nome, endereço, telefone ou e-mail.
+    </p>
+    <p>
+      As preferências do usuário dentro do aplicativo (como favoritos ou status de remoção de anúncios) são armazenadas apenas localmente no próprio dispositivo.
+    </p>
+
+    <h2>2. Serviços de Terceiros e Anúncios</h2>
+    <p>
+      Para manter o aplicativo gratuito, podemos utilizar serviços de terceiros que podem coletar informações usadas para identificar seu dispositivo (como o ID de publicidade do Android), dados de uso e diagnósticos de falha. Esses serviços incluem:
+    </p>
+    <ul>
+      <li><strong>Google Play Services:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a></li>
+      <li><strong>Google AdMob (Anúncios):</strong> <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Políticas do AdMob</a></li>
+      <li><strong>Google Play Billing (Compras no app):</strong> Processamento seguro de pagamentos para recursos opcionais, como remoção de anúncios.</li>
+    </ul>
+
+    <h2>3. Dados de Diagnóstico e Desempenho</h2>
+    <p>
+      Em caso de erro no aplicativo, informações técnicas podem ser coletadas por meio de serviços do Google Play, como modelo do dispositivo, versão do sistema operacional Android, data e hora do erro e configuração do app no momento da falha, com o objetivo de corrigir bugs e melhorar a estabilidade.
+    </p>
+
+    <h2>4. Links Externos</h2>
+    <p>
+      O aplicativo pode conter links para sites externos (como nossa política de privacidade ou a página de avaliação na Google Play Store). Não temos controle sobre o conteúdo ou as práticas de privacidade desses sites de terceiros.
+    </p>
+
+    <h2>5. Privacidade de Crianças</h2>
+    <p>
+      O <strong>Bio FF</strong> não coleta intencionalmente informações pessoais de crianças menores de 13 anos. Caso você seja pai, mãe ou responsável e acredite que seu filho nos forneceu dados pessoais, entre em contato conosco para que possamos tomar as medidas necessárias.
+    </p>
+
+    <h2>6. Seus Direitos (LGPD)</h2>
+    <p>
+      Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD), você pode gerenciar ou redefinir o ID de publicidade do seu dispositivo a qualquer momento nas configurações do Android em: <em>Configurações &gt; Privacidade &gt; Anúncios</em>. Como não armazenamos dados pessoais em servidores próprios, a limpeza dos dados do aplicativo ou a desinstalação remove todas as preferências salvas localmente.
+    </p>
+
+    <h2>7. Aviso de Não Afiliação</h2>
+    <p>
+      Este é um aplicativo utilitário independente criado para ajudar jogadores a personalizar suas biografias com códigos e símbolos. O <strong>Códigos de Bio FF Brasil (Bio FF)</strong> não é afiliado, endossado, patrocinado ou aprovado pela Garena ou por qualquer detentor dos direitos de Free Fire.
+    </p>
+
+    <h2>8. Alterações nesta Política</h2>
+    <p>
+      Podemos atualizar esta Política de Privacidade periodicamente. Recomendamos revisar esta página ocasionalmente para ficar ciente de quaisquer alterações. A data da última atualização estará sempre indicada no topo deste documento.
+    </p>
+
+    <h2>9. Contato</h2>
+    <p>
+      Se você tiver dúvidas ou sugestões sobre esta Política de Privacidade, entre em contato conosco pelo e-mail: <a href="mailto:[SEU EMAIL DE CONTATO]">[SEU EMAIL DE CONTATO]</a>.
+    </p>
+
+    <div class="footer">
+      &copy; 2026 Arise Apps. Todos os direitos reservados.
+    </div>
+  </div>
+</body>
+</html>
